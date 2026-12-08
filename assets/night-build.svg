@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">A quiet night spent building</title>
+  <desc id="desc">An original anime-inspired scene with a neon city, drifting petals, and a blinking code cursor.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#11152f"/>
+      <stop offset="1" stop-color="#35234d"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#292a59"/>
+      <stop offset="1" stop-color="#121b3b"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="0" y2="1">
+      <stop stop-color="#172b46"/>
+      <stop offset="1" stop-color="#111729"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop stop-color="#ffb8d2" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ffb8d2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="320" rx="20" fill="url(#sky)"/>
+  <circle cx="820" cy="96" r="85" fill="url(#moonGlow)"/>
+  <circle cx="820" cy="96" r="27" fill="#ffd5df" opacity=".92"/>
+  <circle cx="831" cy="88" r="26" fill="#252447"/>
+  <g fill="#f5d9ff" opacity=".78">
+    <circle cx="94" cy="62" r="1.7"/><circle cx="170" cy="111" r="1.2"/><circle cx="283" cy="50" r="1.5"/>
+    <circle cx="405" cy="86" r="1.2"/><circle cx="527" cy="43" r="1.6"/><circle cx="671" cy="76" r="1.2"/>
+    <circle cx="923" cy="145" r="1.5"/><circle cx="744" cy="35" r="1.1"/>
+  </g>
+  <rect x="30" y="24" width="940" height="232" rx="12" fill="url(#glass)" stroke="#8e7ab3" stroke-opacity=".38"/>
+  <path d="M30 204h940v52H30z" fill="#17182f"/>
+  <g fill="#222342">
+    <path d="M45 181h72v75H45zM130 153h48v103h-48zM193 175h94v81h-94zM303 139h59v117h-59zM378 166h76v90h-76z"/>
+    <path d="M685 169h66v87h-66zM762 140h77v116h-77zM850 174h48v82h-48zM909 153h44v103h-44z"/>
+  </g>
+  <g fill="#ff9fc9" opacity=".65">
+    <path d="M59 197h8v10h-8zM82 197h8v10h-8zM145 171h7v10h-7zM159 171h7v10h-7zM213 191h8v10h-8zM245 191h8v10h-8zM319 158h8v10h-8zM339 158h8v10h-8zM783 161h8v10h-8zM812 161h8v10h-8zM865 191h8v10h-8zM922 172h8v10h-8z"/>
+  </g>
+  <path d="M30 256h940v1H30z" fill="#f18ab9" opacity=".65"/>
+  <g fill="#ffc4d8" filter="url(#glow)">
+    <g><path d="M0-5C4-5 5-1 0 3-5-1-4-5 0-5z"/><animateTransform attributeName="transform" type="translate" values="170 55;210 128;184 220" dur="9s" repeatCount="indefinite"/></g>
+    <g><path d="M0-5C4-5 5-1 0 3-5-1-4-5 0-5z"/><animateTransform attributeName="transform" type="translate" values="355 25;325 120;360 205" dur="11s" repeatCount="indefinite"/></g>
+    <g><path d="M0-5C4-5 5-1 0 3-5-1-4-5 0-5z"/><animateTransform attributeName="transform" type="translate" values="688 45;722 128;685 224" dur="10s" repeatCount="indefinite"/></g>
+  </g>
+  <g>
+    <rect x="430" y="105" width="250" height="126" rx="9" fill="#0e1225" stroke="#b995d4" stroke-opacity=".8"/>
+    <rect x="439" y="114" width="232" height="108" rx="4" fill="url(#screen)"/>
+    <circle cx="451" cy="124" r="2.5" fill="#ff8eaa"/><circle cx="460" cy="124" r="2.5" fill="#ffd27b"/><circle cx="469" cy="124" r="2.5" fill="#8ce4c2"/>
+    <text x="456" y="151" fill="#ff9fc9" font-family="monospace" font-size="12">&gt; build with curiosity</text>
+    <text x="456" y="174" fill="#8ce4c2" font-family="monospace" font-size="12">&gt; keep it trustworthy</text>
+    <text x="456" y="198" fill="#e6d9ff" font-family="monospace" font-size="12">&gt; ship something useful</text>
+    <rect x="644" y="188" width="7" height="13" fill="#ff9fc9">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M410 238h290l-19 9H429z" fill="#b995d4" opacity=".85"/>
+    <path d="M450 238h210l-11 5H461z" fill="#222342"/>
+  </g>
+  <text x="58" y="82" fill="#f5d9ff" font-family="monospace" font-size="12" letter-spacing="3" opacity=".8">AFTER HOURS / IN BUILD MODE</text>
+  <text x="58" y="112" fill="#fff0f5" font-family="sans-serif" font-size="20" font-weight="600">late-night ideas, carefully built.</text>
+  <path d="M58 127h245" stroke="#ff9fc9" stroke-width="2" opacity=".75"/>
+  <text x="58" y="289" fill="#e6d9ff" font-family="monospace" font-size="11" letter-spacing="2" opacity=".72">SECURITY  ·  AI  ·  THE WEB</text>
+</svg>
