@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/night-build.svg" alt="Animated original anime-style scene of a coder and a sleepy cat by a moonlit city window" width="100%" />
+  <img src="./assets/night-build.gif" alt="Animated original anime-style scene of a coder and a sleepy cat by a moonlit city window" width="100%" />
   <h1>Shourya Sahai</h1>
   <p><em>AI · security · late-night side quests</em></p>
 </div>
