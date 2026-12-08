@@ -1,4 +1,8 @@
-# Shourya Sahai
+<div align="center">
+  <img src="./assets/night-build.svg" alt="Anime-inspired night coding scene with a neon city, drifting petals, and a blinking cursor" width="100%" />
+  <h1>Shourya Sahai</h1>
+  <p><em>Late-night ideas, carefully built.</em></p>
+</div>
 
 I like building things that sit at an interesting intersection: **useful, a little unexpected, and safe to trust**. Lately, that has meant exploring AI-powered workflows, security-minded tools, and the interfaces that make them feel approachable.
 
