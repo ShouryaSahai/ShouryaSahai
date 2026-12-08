@@ -4,18 +4,28 @@
   <p><em>Late-night ideas, carefully built.</em></p>
 </div>
 
-I like building things that sit at an interesting intersection: **useful, a little unexpected, and safe to trust**. Lately, that has meant exploring AI-powered workflows, security-minded tools, and the interfaces that make them feel approachable.
+I like taking ideas apart to see how they work, then building them back into something useful. Lately, I've been exploring the overlap between **AI, security, and good product design**—especially the question of how to make powerful tools safer to trust.
 
-## A few things I've been making
+## Next arc: from tokens to text
+
+I want to build a **small language model from scratch**—not just call an API, but understand the moving parts by building them: tokenization, a tiny transformer, training, and evaluation. The goal is to follow the whole journey from raw text to a model making its next-token guess.
+
+```text
+QUEST   build a tiny language model
+PATH    text → tokens → transformer → training → evaluation
+STATUS  on the horizon
+```
+
+## Things I've been making
 
 - **[CartGuard](https://github.com/ShouryaSahai/cartguard)** — a trust layer for agent payments: let the AI propose, let policy decide.
 - **[Multi-format Threat Intel Converter](https://github.com/ShouryaSahai/multi-format-threat-intel-converter)** — turn one security source into a set of communication-ready formats.
 - **[Vcon](https://github.com/ShouryaSahai/vcon)** — exploring brand checks before content goes public.
 
-## The questions I keep coming back to
+## Questions worth a side quest
 
-- How do we make AI useful without handing it the keys?
-- Can security feel like part of a good product, rather than a speed bump?
-- What small idea would be more fun to build than to leave as a browser tab?
+- What actually happens between a prompt and the next token?
+- How do you make an AI agent useful without handing it the keys?
+- Can a security feature feel like a thoughtful part of the product?
 
-You'll find experiments in **Python, TypeScript, and web development** here. Some are polished; some are me following a question to see where it goes.
+You'll find experiments in **Python, TypeScript, and web development** here. Some are polished; some start as a question I couldn't leave alone.
